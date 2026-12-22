@@ -55,6 +55,30 @@ Most of my client and product code is maintained in private repositories. The ar
 - API development and third-party integrations
 - Deployment, maintenance, and ongoing product improvement
 
+## Project Showcase
+
+A summary of the solutions I build. Source code for client and product work remains in private repositories; this showcase highlights the type of systems delivered and the technologies behind them.
+
+| Showcase | Technologies | Highlights |
+| --- | --- | --- |
+| **POS and Inventory System** | Vue 3, Laravel, MariaDB | Sales, billing, stock management, and reporting for retail operations |
+| **Business Web Platform** | Vue 3, Nuxt, TypeScript, SCSS | Dashboards, admin panels, and custom business workflows |
+| **Mobile Application** | Flutter, Dart, Firebase | Cross-platform app experience for Android and iOS |
+| **AI Automation Solution** | Python, OpenAI APIs, FastAPI | AI chatbots, intelligent workflows, and task automation |
+| **ERP / CRM / HRM System** | Laravel, Vue 3, MySQL, MariaDB | Operations, customer, and team management in one system |
+| **E-Commerce Solution** | WordPress, WooCommerce, Shopify | Online stores with product, order, and payment management |
+| **[NouFlix App](https://github.com/noumanyousafkhan/nouflix-app)** | Mobile App | Official NouFlix app download repository by NexTash SMC PVT LTD |
+
+## GitHub Activity
+
+My contribution graph includes private contributions, so visitors can see my overall activity and consistency without any private code or repository details being exposed.
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=noumanyousafkhan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=noumanyousafkhan&layout=compact&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=noumanyousafkhan&hide_border=true)
+
 ## About
 
 | | |
