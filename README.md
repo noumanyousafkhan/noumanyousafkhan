@@ -71,13 +71,11 @@ A summary of the solutions I build. Source code for client and product work rema
 
 ## GitHub Activity
 
-My contribution graph includes private contributions, so visitors can see my overall activity and consistency without any private code or repository details being exposed.
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=noumanyousafkhan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=noumanyousafkhan&layout=compact&hide_border=true)
+Most of my work is delivered through private repositories. My contribution graph includes private contributions, so visitors can see my overall activity, consistency, and progress without any private code, repository names, or client details being exposed.
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=noumanyousafkhan&hide_border=true)
+
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=noumanyousafkhan&theme=github&hide_border=true&custom_title=Contribution%20Activity)
 
 ## About
 
