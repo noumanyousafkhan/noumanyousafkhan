@@ -73,9 +73,13 @@ A summary of the solutions I build. Source code for client and product work rema
 
 Most of my work is delivered through private repositories. My contribution graph includes private contributions, so visitors can see my overall activity, consistency, and progress without any private code, repository names, or client details being exposed.
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=noumanyousafkhan&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=noumanyousafkhan&theme=dark&hide_border=true&border_radius=12" alt="GitHub Streak" />
+</p>
 
-![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=noumanyousafkhan&theme=github&hide_border=true&custom_title=Contribution%20Activity)
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=noumanyousafkhan&theme=react-dark&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" />
+</p>
 
 ## About
 
