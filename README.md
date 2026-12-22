@@ -31,6 +31,30 @@ I focus on understanding the problem first, then designing and delivering soluti
 | **Cloud and DevOps** | AWS, Google Cloud, Firebase, Docker, GitHub Actions, CI/CD, Nginx, Linux, VPS Deployment |
 | **Tools and Platforms** | Git, GitHub, VS Code, Postman, Figma, Jira, Trello, npm, Composer |
 
+## Selected Work
+
+Most of my client and product code is maintained in private repositories. The areas below summarize the type of work I deliver, without exposing private code or client details.
+
+| Area | Focus |
+| --- | --- |
+| **Web Applications** | Business websites, dashboards, admin panels, and custom web platforms |
+| **Mobile Applications** | Cross-platform apps with a clean, dependable user experience |
+| **Custom Business Software** | Systems built around specific business processes and workflows |
+| **POS and Inventory Systems** | Sales, billing, stock, and day-to-day retail operations |
+| **AI-Powered Solutions** | AI features, chatbots, and workflow automation for practical business use |
+| **ERP, CRM and HRM** | Internal management systems for operations, customers, and teams |
+
+## Services
+
+- Web development and web application development
+- Mobile app development
+- Custom software development
+- AI solutions and automation
+- POS, inventory, ERP, CRM, and HRM systems
+- E-commerce and CMS development
+- API development and third-party integrations
+- Deployment, maintenance, and ongoing product improvement
+
 ## About
 
 | | |
